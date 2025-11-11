@@ -1,0 +1,11 @@
+*.env
+__pycache__/
+.promptflow/*
+!.promptflow/flow.tools.json
+.runs/
+.ipynb_checkpoints/*
+.venv
+.chainlit
+.env
+.simulation
+.files/
