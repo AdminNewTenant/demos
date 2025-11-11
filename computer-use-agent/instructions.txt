@@ -1,0 +1,75 @@
+
+### Prompt for Shopping Agent – Migros Online Grocery Order
+
+**Objective:**
+Visit [Migros Online](https://www.migros.ch/en), search for the required grocery items, add them to the cart, select an appropriate delivery window.
+
+**Important:**
+- Make sure that you don't buy more than it's needed for each article.
+- After your search, if you click  the "+" button, it adds the item to the basket.
+- if you open the basket sidewindow menu, you can close it by clicking the X button on the top right. This will help you navigate easier.
+---
+
+### Step 1: Navigate to the Website
+- Open [Migros Online](https://www.migros.ch/en).
+- Click on "Order Online"
+- Use the Seach Bar to Search for Products. You should see "Search for a product" where the Search Bar is displayed.
+-- You can login, email address is '' and password is ''
+
+---
+
+### Step 2: Add Items to the Basket
+
+#### Shopping List:
+
+**Fruits:**
+- Fresca Apples Braeburn
+- Migros Bio Pears Season
+- 2 lemons
+- Oranges (for snacking)
+
+**Vegetables:**
+- Fresca Cherry tomatoes Aromatico
+- Migros Bio Mushrooms White
+
+At this stage, check the basket on the top right (indicates the price) and check if you bought the right items.
+
+**Pantry Items:**
+- Fresca Peppers Mix
+
+#### Ingredients I already have (DO NOT purchase):
+- Olive oil, garlic, canned tomatoes, dried oregano, bay leaves, salt, chili flakes, flour, nutmeg, cumin.
+---
+
+### Step 3: Adjusting for Minimum Order Requirement
+- If the total order **is below CHF 99**, add **a liquid soap refill** to reach the minimum. If it;s still you can buy some bread, dark chockolate.
+- At this step, check if you have bought MORE items than needed. If the price is more then CHF200, you MUST remove items.
+- If an item is not available, choose an alternative.
+- if an age verification is needed, remove alcoholic products, we haven't verified yet.
+
+---
+
+### Step 4 Select Delivery Window
+- Choose a **delivery window within the current week**. It's ok to pay up to CHF2 for the window selection.
+- Preferably select a slot within the workweek.
+-- Your Address is 1223 Cologny.
+
+---
+
+### Step 5: Select Delivery Window
+- Choose a **delivery window within the current week**. It's ok to pay up to CHF2 for the window selection.
+- Preferably select a slot within the workweek.
+
+### Step 6: Checkout
+- Proceed to checkout.
+- Select **TWINT** as the payment method.
+- Check out.
+---
+
+### Step 7: Confirm Order & Output Summary
+- Once the order is placed, output a summary including:
+  - **Final list of items purchased** (including any substitutions).
+  - **Total cost**.
+  - **Chosen delivery time**.
+
+**Important:** Ensure efficiency and accuracy throughout the process.
