@@ -1,0 +1,21 @@
+{
+  "name": "send_email",
+  "description": "Sends an email to a recipient(s).",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "to": {
+        "type": "string",
+        "description": "The email(s) the email should be sent to."
+      },
+      "content": {
+        "type": "string",
+        "description": "The content of the email."
+      }
+    },
+    "required": [
+      "to",
+      "content"
+    ]
+  }
+}
