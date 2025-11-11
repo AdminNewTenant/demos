@@ -1,0 +1,34 @@
+azure_content_understanding_iq/.venv/pyvenv.cfg
+azure_content_understanding_iq/.venv/Scripts/python.exe
+azure_content_understanding_iq/.venv/Scripts/pythonw.exe
+azure_content_understanding_iq/.env
+azure_content_understanding_iq/app.py
+azure_content_understanding_iq/EF à envoyer aux fournisseurs.zip
+azure_content_understanding_iq/enhanced_docs/OCR17.pdf
+azure_content_understanding_iq/jpg/OCR17/page_1.jpg
+azure_content_understanding_iq/jpg/OCR17/page_2.jpg
+azure_content_understanding_iq/jpg/OCR19/page_1.jpg
+azure_content_understanding_iq/jpg/OCR19/page_2.jpg
+azure_content_understanding_iq/jpg/OCR19/page_3.jpg
+azure_content_understanding_iq/jpg/OCR19/page_4.jpg
+azure_content_understanding_iq/jpg/OCR19/page_5.jpg
+azure_content_understanding_iq/jpg/OCR19/page_6.jpg
+azure_content_understanding_iq/jpg/OCR19/page_7.jpg
+azure_content_understanding_iq/json/OCR17_classification.json
+azure_content_understanding_iq/json/OCR19.json
+azure_content_understanding_iq/json/OCR19_classification.json
+azure_content_understanding_iq/Ordre du jour demo.pptx
+azure_content_understanding_iq/output_rotated/OCR17.pdf
+azure_content_understanding_iq/output_rotated/OCR19.pdf
+azure_content_understanding_iq/raw/OCR1.1.pdf
+azure_content_understanding_iq/raw/OCR1.10.pdf
+azure_content_understanding_iq/raw/OCR1.7.pdf
+azure_content_understanding_iq/raw/OCR1.9.pdf
+azure_content_understanding_iq/requirements.txt
+azure_content_understanding_iq/Requis de la démo.docx
+azure_content_understanding_iq/src/classification_investissement_quebec.py
+azure_content_understanding_iq/src/Example Firearms OCR.py
+azure_content_understanding_iq/src/Intelligence Documentaire Investissement Quebec.py
+azure_content_understanding_iq/test.py
+azure_content_understanding_iq/uploaded_docs/OCR17.pdf
+azure_content_understanding_iq/vault_docs/OCR17.pdf

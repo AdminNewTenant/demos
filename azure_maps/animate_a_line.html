@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Azure Maps Animated GeoJSON Polygons</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://atlas.microsoft.com/sdk/javascript/mapcontrol/2/atlas.min.js"></script>
+    <link rel="stylesheet" href="https://atlas.microsoft.com/sdk/javascript/mapcontrol/2/atlas.min.css">
+    <style>
+        #myMap { width: 100%; height: 600px; }
+    </style>
+</head>
+<body>
+    <h1>Animated GeoJSON Polygons</h1>
+    <div id="myMap"></div>
+    <script>
+        const subscriptionKey = '93mMbjS8Jljje0h6yqHQmNhqI9hfusDFMr8RkWIOmXz9CvlzAcJWJQQJ99BGACYeBjFQTDUEAAAgAZMP4U4W'; // Replace with your key
+
+        const map = new atlas.Map('myMap', {
+            center: [-74, 44], // Center near your polygons
+            zoom: 5,
+            style: 'satellite', // Set map style to satellite
+            authOptions: {
+                authType: 'subscriptionKey',
+                subscriptionKey: subscriptionKey
+            }
+        });
+
+        map.events.add('ready', function () {
+            fetch('AI Generated GeoJson Ranges.json')
+                .then(response => response.json())
+                .then(geojson => {
+                    // Add polygons to map
+                    const source = new atlas.source.DataSource();
+                    map.sources.add(source);
+                    source.add(geojson);
+
+                    // Show polygons
+                    map.layers.add(new atlas.layer.PolygonLayer(source, 'polygon-layer', {
+                        fillColor: 'rgba(0, 120, 255, 0.3)',
+                        strokeColor: 'blue',
+                        strokeWidth: 2
+                    }));
+
+                    // Animate outlines for each polygon
+                    geojson.features.forEach((feature, idx) => {
+                        if (feature.geometry.type === 'Polygon') {
+                            let coords = feature.geometry.coordinates;
+                            // If not wrapped, wrap it (handle both valid and invalid GeoJSON)
+                            if (!Array.isArray(coords[0][0])) {
+                                coords = [coords];
+                            }
+                            // Animate the outer ring only
+                            animatePolygonOutline(coords[0], idx);
+                        }
+                    });
+
+                    // Fit map to data
+                    const bounds = atlas.data.BoundingBox.fromData(geojson);
+                    map.setCamera({ bounds: bounds, padding: 50 });
+                })
+                .catch(err => {
+                    console.error('Failed to load or parse GeoJSON:', err);
+                });
+
+            // Animate the outline of a polygon
+            function animatePolygonOutline(coords, layerIdx) {
+                let current = 2;
+                const sourceId = 'line-source-' + layerIdx;
+                const layerId = 'line-layer-' + layerIdx;
+
+                // Create a new data source for the animated line
+                const lineSource = new atlas.source.DataSource(sourceId);
+                map.sources.add(lineSource);
+
+                // Add the line layer
+                map.layers.add(new atlas.layer.LineLayer(lineSource, layerId, {
+                    strokeColor: 'red',
+                    strokeWidth: 4
+                }));
+
+                function drawStep() {
+                    if (current <= coords.length) {
+                        // Draw partial line
+                        const partialLine = {
+                            type: 'Feature',
+                            geometry: {
+                                type: 'LineString',
+                                coordinates: coords.slice(0, current)
+                            }
+                        };
+                        lineSource.setShapes([partialLine]);
+                        current++;
+                        setTimeout(drawStep, 50); // Adjust speed here
+                    }
+                }
+                drawStep();
+            }
+        });
+    </script>
+</body>
+</html>
