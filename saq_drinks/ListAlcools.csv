@@ -1,0 +1,101 @@
+IDAlcool,NomAlcool,TypeAlcool,Degré,Pays
+1,Whisky,Vin rosé,8.6,France
+2,Vodka,Cidre,35.7,Écosse
+3,Rhum,Digestif,21.9,Brésil
+4,Tequila,Cidre,41.6,Japon
+5,Gin,Champagne,41.2,Italie
+6,Cognac,Liqueur,41.8,Brésil
+7,Armagnac,Spiritueux,59.4,Mexique
+8,Calvados,Digestif,4.1,Écosse
+9,Absinthe,Cidre,13.2,Irlande
+10,Pastis,Spiritueux,49.0,États-Unis
+11,Saké,Apéritif,29.3,Japon
+12,Mezcal,Vin rouge,44.2,États-Unis
+13,Grappa,Digestif,58.0,États-Unis
+14,Baijiu,Apéritif,23.6,Espagne
+15,Soju,Spiritueux,47.2,Brésil
+16,Pisco,Champagne,46.5,Écosse
+17,Brandy,Cidre,30.0,France
+18,Bourbon,Champagne,6.3,Japon
+19,Porto,Cidre,16.3,Mexique
+20,Sherry,Vin rosé,19.2,Italie
+21,Vermouth,Bière,29.4,Italie
+22,Amaretto,Apéritif,20.1,Brésil
+23,Cointreau,Vin blanc,30.2,Espagne
+24,Triple sec,Vin rouge,45.8,France
+25,Chartreuse,Digestif,53.9,France
+26,Bénédictine,Cidre,46.7,Espagne
+27,Limoncello,Vin blanc,12.4,Écosse
+28,Sambuca,Cidre,42.7,Italie
+29,Ouzo,Digestif,46.7,Espagne
+30,Aquavit,Bière,43.0,France
+31,Campari,Liqueur,35.6,Italie
+32,Aperol,Vin blanc,19.9,Allemagne
+33,Jägermeister,Vin rouge,42.7,Japon
+34,Kahlúa,Digestif,11.7,États-Unis
+35,Baileys,Apéritif,48.8,Japon
+36,Malibu,Liqueur,45.8,France
+37,Frangelico,Digestif,51.2,Japon
+38,Galliano,Apéritif,33.8,Espagne
+39,Drambuie,Apéritif,4.9,Allemagne
+40,Grand Marnier,Vin blanc,20.3,Écosse
+41,Chambord,Vin blanc,6.0,Japon
+42,Midori,Champagne,52.0,Irlande
+43,Southern Comfort,Liqueur,21.6,États-Unis
+44,Hpnotiq,Cidre,4.3,Mexique
+45,Tuaca,Liqueur,53.9,France
+46,Pernod,Vin rouge,15.3,France
+47,Ricard,Apéritif,52.0,Irlande
+48,Metaxa,Champagne,20.2,France
+49,Slivovitz,Digestif,37.3,Japon
+50,Rakia,Vin rouge,45.6,Écosse
+51,Cachaça,Liqueur,9.0,France
+52,Sochu,Vin rouge,39.9,Allemagne
+53,Makgeolli,Vin rouge,40.9,Espagne
+54,Tepache,Digestif,50.6,Irlande
+55,Chicha,Apéritif,36.9,Italie
+56,Pulque,Apéritif,43.2,France
+57,Kvass,Bière,25.9,Brésil
+58,Schnapps,Vin rouge,8.8,Japon
+59,Kirsch,Digestif,11.5,États-Unis
+60,Mirabelle,Bière,30.9,États-Unis
+61,Poire Williams,Spiritueux,31.1,Japon
+62,Cidre brut,Digestif,14.6,Espagne
+63,Cidre doux,Vin blanc,53.0,Écosse
+64,Crémant,Vin rouge,21.8,Allemagne
+65,Prosecco,Vin rouge,38.1,Mexique
+66,Lambrusco,Apéritif,10.9,Allemagne
+67,Barolo,Apéritif,40.4,Espagne
+68,Chianti,Spiritueux,29.6,Irlande
+69,Rioja,Spiritueux,32.8,Écosse
+70,Tempranillo,Cidre,51.5,Irlande
+71,Zinfandel,Cidre,38.4,Mexique
+72,Cabernet Sauvignon,Vin blanc,48.9,Japon
+73,Merlot,Bière,41.1,Japon
+74,Pinot Noir,Cidre,36.3,Japon
+75,Chardonnay,Apéritif,8.5,Écosse
+76,Sauvignon Blanc,Digestif,20.9,Italie
+77,Riesling,Vin rosé,8.2,Mexique
+78,Gewurztraminer,Champagne,18.5,Espagne
+79,Moscato,Vin rouge,5.6,Écosse
+80,Syrah,Digestif,28.2,Mexique
+81,Grenache,Liqueur,30.3,Brésil
+82,Malbec,Bière,37.4,Écosse
+83,Torrontés,Digestif,57.5,Irlande
+84,Viognier,Cidre,20.5,Italie
+85,Fiano,Spiritueux,9.2,États-Unis
+86,Nero d'Avola,Vin rosé,35.9,Espagne
+87,Montepulciano,Liqueur,29.0,Écosse
+88,Sangiovese,Digestif,33.8,Écosse
+89,Albariño,Spiritueux,18.4,Mexique
+90,Carignan,Vin rouge,44.3,Irlande
+91,Bock,Liqueur,27.5,États-Unis
+92,Pilsner,Digestif,54.7,Japon
+93,Lager,Vin rouge,41.2,Écosse
+94,Ale,Bière,16.7,Allemagne
+95,Stout,Bière,48.9,Espagne
+96,Porter,Bière,46.2,États-Unis
+97,Blanche,Champagne,41.3,États-Unis
+98,Trappiste,Vin rouge,55.8,Mexique
+99,IPA,Vin blanc,53.7,Allemagne
+100,Saison,Apéritif,5.9,Japon

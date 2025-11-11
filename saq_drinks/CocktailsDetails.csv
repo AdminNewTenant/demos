@@ -1,0 +1,16 @@
+﻿IDCocktail,NomCocktail,Alcool,IDAlcool,IngrédientsSupplémentaires,Préparation
+1,Mojito,Rhum blanc,3,"Menthe fraîche, Sucre, Citron vert, Eau gazeuse, Glace pilée",Écraser la menthe avec le sucre et le citron vert. Ajouter le rhum et compléter avec de l'eau gazeuse et de la glace.
+2,Margarita,Triple sec,24,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+2,Margarita,Tequila,4,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+3,Cosmopolitan,Triple sec,24,"Jus de cranberry, Jus de citron vert",Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+3,Cosmopolitan,Vodka,2,"Jus de cranberry, Jus de citron vert",Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+4,Bloody Mary,Vodka,2,"Jus de tomate, Jus de citron, Sauce Worcestershire, Tabasco, Sel, Poivre",Mélanger tous les ingrédients dans un verre avec de la glace. Remuer doucement.
+5,Old Fashioned,Whisky,1,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+6,Negroni,Vermouth rouge,21,Campari,Verser tous les ingrédients dans un verre avec de la glace et remuer.
+6,Negroni,Gin,5,Campari,Verser tous les ingrédients dans un verre avec de la glace et remuer.
+7,Sidecar,Triple sec,24,Jus de citron,Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+7,Sidecar,Cognac,6,Jus de citron,Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+8,French 75,Champagne,48,"Jus de citron, Sucre","Secouer le gin, le jus de citron et le sucre, puis compléter avec du champagne."
+8,French 75,Gin,5,"Jus de citron, Sucre","Secouer le gin, le jus de citron et le sucre, puis compléter avec du champagne."
+9,Caipirinha,Cachaça,51,"Citron vert, Sucre","Écraser le citron vert avec le sucre, ajouter la cachaça et de la glace pilée."
+10,Whisky Sour,Bourbon,18,"Jus de citron, Sucre, Blanc d'œuf (optionnel)",Secouer tous les ingrédients avec de la glace et filtrer dans un verre.

@@ -1,0 +1,51 @@
+IDCocktail,NomCocktail,Alcool,IDAlcool,IngrédientsSupplémentaires,Préparation
+1,Mojito,Rhum blanc,1,"Menthe fraîche, Sucre, Citron vert, Eau gazeuse, Glace pilée",Écraser la menthe avec le sucre et le citron vert. Ajouter le rhum et compléter avec de l'eau gazeuse et de la glace.
+2,Margarita,Tequila | Triple sec,3 | 6,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+3,Cosmopolitan,Vodka | Triple sec,2 | 6,"Jus de cranberry, Jus de citron vert",Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+4,Bloody Mary,Vodka,2,"Jus de tomate, Jus de citron, Sauce Worcestershire, Tabasco, Sel, Poivre",Mélanger tous les ingrédients dans un verre avec de la glace. Remuer doucement.
+5,Old Fashioned,Whisky,5,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+6,Negroni,Gin | Vermouth rouge,4 | 7,Campari,Verser tous les ingrédients dans un verre avec de la glace et remuer.
+7,Sidecar,Cognac | Triple sec,6 | 8,Jus de citron,Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+8,French 75,Gin | Champagne,4 | 9,"Jus de citron, Sucre","Secouer le gin, le jus de citron et le sucre, puis compléter avec du champagne."
+9,Caipirinha,Cachaça,12,"Citron vert, Sucre","Écraser le citron vert avec le sucre, ajouter la cachaça et de la glace pilée."
+10,Whisky Sour,Bourbon,13,"Jus de citron, Sucre, Blanc d'œuf (optionnel)",Secouer tous les ingrédients avec de la glace et filtrer dans un verre.
+11,Whisky Sour Variation 10,Bourbon,13,"Jus de citron, Sucre, Blanc d'œuf (optionnel)",Secouer tous les ingrédients avec de la glace et filtrer dans un verre.
+12,Cosmopolitan Variation 11,Vodka | Triple sec,2 | 6,"Jus de cranberry, Jus de citron vert",Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+13,Mojito Variation 12,Rhum blanc,1,"Menthe fraîche, Sucre, Citron vert, Eau gazeuse, Glace pilée",Écraser la menthe avec le sucre et le citron vert. Ajouter le rhum et compléter avec de l'eau gazeuse et de la glace.
+14,Cosmopolitan Variation 13,Vodka | Triple sec,2 | 6,"Jus de cranberry, Jus de citron vert",Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+15,French 75 Variation 14,Gin | Champagne,4 | 9,"Jus de citron, Sucre","Secouer le gin, le jus de citron et le sucre, puis compléter avec du champagne."
+16,Whisky Sour Variation 15,Bourbon,13,"Jus de citron, Sucre, Blanc d'œuf (optionnel)",Secouer tous les ingrédients avec de la glace et filtrer dans un verre.
+17,Old Fashioned Variation 16,Whisky,5,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+18,Bloody Mary Variation 17,Vodka,2,"Jus de tomate, Jus de citron, Sauce Worcestershire, Tabasco, Sel, Poivre",Mélanger tous les ingrédients dans un verre avec de la glace. Remuer doucement.
+19,Sidecar Variation 18,Cognac | Triple sec,6 | 8,Jus de citron,Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+20,Negroni Variation 19,Gin | Vermouth rouge,4 | 7,Campari,Verser tous les ingrédients dans un verre avec de la glace et remuer.
+21,Whisky Sour Variation 20,Bourbon,13,"Jus de citron, Sucre, Blanc d'œuf (optionnel)",Secouer tous les ingrédients avec de la glace et filtrer dans un verre.
+22,Old Fashioned Variation 21,Whisky,5,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+23,Margarita Variation 22,Tequila | Triple sec,3 | 6,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+24,Caipirinha Variation 23,Cachaça,12,"Citron vert, Sucre","Écraser le citron vert avec le sucre, ajouter la cachaça et de la glace pilée."
+25,Mojito Variation 24,Rhum blanc,1,"Menthe fraîche, Sucre, Citron vert, Eau gazeuse, Glace pilée",Écraser la menthe avec le sucre et le citron vert. Ajouter le rhum et compléter avec de l'eau gazeuse et de la glace.
+26,Margarita Variation 25,Tequila | Triple sec,3 | 6,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+27,Whisky Sour Variation 26,Bourbon,13,"Jus de citron, Sucre, Blanc d'œuf (optionnel)",Secouer tous les ingrédients avec de la glace et filtrer dans un verre.
+28,Cosmopolitan Variation 27,Vodka | Triple sec,2 | 6,"Jus de cranberry, Jus de citron vert",Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+29,Bloody Mary Variation 28,Vodka,2,"Jus de tomate, Jus de citron, Sauce Worcestershire, Tabasco, Sel, Poivre",Mélanger tous les ingrédients dans un verre avec de la glace. Remuer doucement.
+30,Margarita Variation 29,Tequila | Triple sec,3 | 6,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+31,Mojito Variation 30,Rhum blanc,1,"Menthe fraîche, Sucre, Citron vert, Eau gazeuse, Glace pilée",Écraser la menthe avec le sucre et le citron vert. Ajouter le rhum et compléter avec de l'eau gazeuse et de la glace.
+32,Cosmopolitan Variation 31,Vodka | Triple sec,2 | 6,"Jus de cranberry, Jus de citron vert",Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+33,Margarita Variation 32,Tequila | Triple sec,3 | 6,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+34,Old Fashioned Variation 33,Whisky,5,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+35,Bloody Mary Variation 34,Vodka,2,"Jus de tomate, Jus de citron, Sauce Worcestershire, Tabasco, Sel, Poivre",Mélanger tous les ingrédients dans un verre avec de la glace. Remuer doucement.
+36,Whisky Sour Variation 35,Bourbon,13,"Jus de citron, Sucre, Blanc d'œuf (optionnel)",Secouer tous les ingrédients avec de la glace et filtrer dans un verre.
+37,Mojito Variation 36,Rhum blanc,1,"Menthe fraîche, Sucre, Citron vert, Eau gazeuse, Glace pilée",Écraser la menthe avec le sucre et le citron vert. Ajouter le rhum et compléter avec de l'eau gazeuse et de la glace.
+38,Margarita Variation 37,Tequila | Triple sec,3 | 6,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
+39,Caipirinha Variation 38,Cachaça,12,"Citron vert, Sucre","Écraser le citron vert avec le sucre, ajouter la cachaça et de la glace pilée."
+40,Sidecar Variation 39,Cognac | Triple sec,6 | 8,Jus de citron,Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+41,French 75 Variation 40,Gin | Champagne,4 | 9,"Jus de citron, Sucre","Secouer le gin, le jus de citron et le sucre, puis compléter avec du champagne."
+42,Old Fashioned Variation 41,Whisky,5,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+43,Sidecar Variation 42,Cognac | Triple sec,6 | 8,Jus de citron,Secouer tous les ingrédients avec de la glace et filtrer dans un verre à cocktail.
+44,French 75 Variation 43,Gin | Champagne,4 | 9,"Jus de citron, Sucre","Secouer le gin, le jus de citron et le sucre, puis compléter avec du champagne."
+45,Old Fashioned Variation 44,Whisky,5,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+46,French 75 Variation 45,Gin | Champagne,4 | 9,"Jus de citron, Sucre","Secouer le gin, le jus de citron et le sucre, puis compléter avec du champagne."
+47,Bloody Mary Variation 46,Vodka,2,"Jus de tomate, Jus de citron, Sauce Worcestershire, Tabasco, Sel, Poivre",Mélanger tous les ingrédients dans un verre avec de la glace. Remuer doucement.
+48,Negroni Variation 47,Gin | Vermouth rouge,4 | 7,Campari,Verser tous les ingrédients dans un verre avec de la glace et remuer.
+49,Old Fashioned Variation 48,Whisky,5,"Sucre, Angostura bitters, Zeste d'orange","Écraser le sucre avec les bitters, ajouter le whisky et remuer avec de la glace."
+50,Margarita Variation 49,Tequila | Triple sec,3 | 6,"Jus de citron vert, Sel","Secouer la tequila, le triple sec et le jus de citron avec de la glace. Servir dans un verre givré au sel."
